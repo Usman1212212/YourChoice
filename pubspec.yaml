@@ -1,0 +1,137 @@
+name: clothify
+description: "Clothify - Virtual Try-On App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  sqflite: ^2.4.2
+  path: ^1.8.3
+  path_provider: ^2.1.1
+  provider: ^6.0.5  # For state management
+  shared_preferences: ^2.2.0  # For local storage
+  fluttertoast: ^8.2.4  # For toast notifications
+  image_picker: ^1.1.2
+  camera: ^0.11.1  # For camera access
+  google_mlkit_pose_detection: ^0.14.0  # For body pose detection
+  google_mlkit_face_detection: ^0.13.1
+  google_mlkit_commons: ^0.11.0  # Common dependencies for ML Kit
+  ar_flutter_plugin:
+    path: plugin_fixes/ar_flutter_plugin  # Local path to the plugin with fixes
+  vector_math: ^2.1.4
+  permission_handler: ^10.1.0
+  share_plus: ^7.0.0
+  image: ^4.5.4
+  model_viewer_plus: ^1.9.3
+  http: ^1.3.0
+  http_parser: ^4.1.2
+  flutter_spinkit: ^5.2.1
+  crypto: ^3.0.6
+  image_compare_slider: ^2.8.0
+  file_picker: ^10.1.9
+
+dependency_overrides:
+  permission_handler_android:
+    path: plugin_fixes/permission_handler_android
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/Logos/app_logo.png"
+
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+  - assets/Jackets/
+  - assets/Logos/
+  - assets/Recommendations/
+  - assets/Shirts/
+  - assets/T-Shirts/
+  - assets/
+  - assets/triangle.png
+  - assets/Logos/t-shirt_logo.png
+  - assets/Logos/formal-shirt_logo.png
+  - assets/Logos/jacket_logo.png
+  - assets/Shirts/shirt1.png
+  - assets/Shirts/shirt2.png
+  - assets/Shirts/shirt3.png
+  - assets/Shirts/shirt4.png
+  - assets/Shirts/shirt5.png
+  - assets/Shirts/shirt1.glb
+  - assets/Shirts/shirt2.glb
+  - assets/Shirts/shirt3.glb
+  - assets/Shirts/shirt4.glb
+  - assets/Shirts/shirt5.glb
+  - assets/Jackets/jacket1.png
+  - assets/Jackets/jacket2.png
+  - assets/Jackets/jacket3.png
+  - assets/Jackets/jacket4.png
+  - assets/Jackets/jacket5.png
+  - assets/Jackets/jacket1.glb
+  - assets/Jackets/jacket2.glb
+  - assets/Jackets/jacket3.glb
+  - assets/Jackets/jacket3d.glb
+  - assets/Jackets/jacket4.glb
+  - assets/Jackets/jacket5.glb
+  - assets/T-Shirts/t-shirt1.png
+  - assets/T-Shirts/t-shirt2.png
+  - assets/T-Shirts/t-shirt3.png
+  - assets/T-Shirts/t-shirt4.png
+  - assets/T-Shirts/t-shirt5.png
+  - assets/T-Shirts/t-shirt1.glb
+  - assets/T-Shirts/t-shirt2.glb
+  - assets/T-Shirts/t-shirt3.glb
+  - assets/T-Shirts/t-shirt4.glb
+  - assets/T-Shirts/t-shirt5.glb
+  - assets/Logos/aboutus_logo.png
+  - assets/shirt_model.glb
+
+  - assets/Recommendations\Color\Brown Leather Jacket.png
+  - assets/Recommendations\Color\Classic Black T-Shirt.png
+  - assets/Recommendations\Color\Navy Blue Jacket.png
+  - assets/Recommendations\Color\Olive Green T-Shirt.png
+  - assets/Recommendations\Color\Rust Orange Casual Shirt.png
+  - assets/Recommendations\Color\White Button-Up Shirt.png
+
+  - assets/Recommendations\Ocassionl\Formal\Formal Dress Shirt.png
+  - assets/Recommendations\Ocassionl\Formal\Formal Suit Jacket.png
+  - assets/Recommendations\Ocassionl\Formal\Premium Undershirt.png
+  - assets/Recommendations\Ocassionl\Sports\Athletic Training Shirt.png
+  - assets/Recommendations\Ocassionl\Sports\Performance T-Shirt.png
+  - assets/Recommendations\Ocassionl\Sports\Sports Performance Jacket.png
+
+  - assets/Recommendations\Seasonal\Fall\Flannel Button-Up Shirt.png
+  - assets/Recommendations\Seasonal\Fall\Long-Sleeve Thermal T-Shirt.png
+  - assets/Recommendations\Seasonal\Fall\Quilted Field Jacket.png
+  - assets/Recommendations\Seasonal\Spring\Light Layered T-Shirt.png
+  - assets/Recommendations\Seasonal\Spring\Light Rain Jacket.png
+  - assets/Recommendations\Seasonal\Spring\Spring Casual Shirt.png
+  - assets/Recommendations\Seasonal\Summer\Breathable Cotton T-Shirt.png
+  - assets/Recommendations\Seasonal\Summer\Short-Sleeve Linen Shirt.png
+  - assets/Recommendations\Seasonal\Summer\Ultralight Windbreaker.png
+  - assets/Recommendations\Seasonal\Winter\Heavy Thermal Undershirt.png
+  - assets/Recommendations\Seasonal\Winter\Insulated Winter Parka.png
+  - assets/Recommendations\Seasonal\Winter\Thick Flannel Shirt.png
+
+  - assets/Recommendations\Style\Casual\Classic Casual Shirt.png
+  - assets/Recommendations\Style\Casual\Everyday Denim Jacket.png
+  - assets/Recommendations\Style\Casual\Relaxed Fit T-Shirt.png
+  - assets/Recommendations\Style\Formal\Classic Dress Shirt.png
+  - assets/Recommendations\Style\Formal\Premium Undershirt.png
+  - assets/Recommendations\Style\Formal\Tailored Suit Jacket.png
